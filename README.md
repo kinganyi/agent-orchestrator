@@ -1,19 +1,19 @@
 <div align="center">
   <img src="./assets/logo.png" alt="ANYI — agent-orchestrator logo" width="108" height="108" />
 
-  <h1>agent-orchestrator</h1>
+  <h1>agent-orchestrator — Multi-Agent Coding Skill</h1>
 
-  <p><strong>Turn multi-agent coding from "hoping models behave" into deterministic engineering discipline.</strong></p>
+  <p><strong>A cross-host Agent Skill (<code>SKILL.md</code>) &amp; zero-dependency verification suite that turns multi-agent coding from "hoping models behave" into deterministic engineering discipline.</strong></p>
 
   <p>
     <strong>English</strong> | <a href="./README.zh-CN.md">简体中文</a>
   </p>
 
   <p>
-    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-3B82F6.svg?style=flat-square" alt="License: MIT" /></a>
-    <img src="https://img.shields.io/badge/Agent_Skills_Standard-AAIF-06B6D4.svg?style=flat-square" alt="Agent Skills Standard (AAIF)" />
+    <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md_(AAIF_Standard)-FF6A00.svg?style=flat-square" alt="Agent Skill: SKILL.md Standard" />
+    <img src="https://img.shields.io/badge/Cross--Host-Claude_Code_%7C_Codex_%7C_Cursor_%7C_WorkBuddy_%7C_DSH-6366F1.svg?style=flat-square" alt="Cross-Host Compatible" />
     <img src="https://img.shields.io/badge/Dependencies-Zero_(Stdlib_Only)-10B981.svg?style=flat-square" alt="Zero Dependencies" />
-    <img src="https://img.shields.io/badge/Cross--Host-Claude_Code_%7C_Codex_%7C_Cursor_%7C_DSH-6366F1.svg?style=flat-square" alt="Cross-Host Compatible" />
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-3B82F6.svg?style=flat-square" alt="License: MIT" /></a>
   </p>
 </div>
 

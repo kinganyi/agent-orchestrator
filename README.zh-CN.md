@@ -1,19 +1,19 @@
 <div align="center">
   <img src="./assets/logo.png" alt="ANYI — agent-orchestrator logo" width="108" height="108" />
 
-  <h1>agent-orchestrator</h1>
+  <h1>agent-orchestrator — 多 Agent 协同编排 Skill</h1>
 
-  <p><strong>把多 Agent 协同编码从“靠大模型自觉”，变成可探测、可隔离、可复跑的确定性工程纪律。</strong></p>
+  <p><strong>一套跨宿主通用的 Agent Skill（<code>SKILL.md</code> 技能包）与零依赖校验工具链——把多 AI 协同编码从“靠大模型自觉”，变成可探测、可隔离、可复跑的确定性工程纪律。</strong></p>
 
   <p>
     <a href="./README.md">English</a> | <strong>简体中文</strong>
   </p>
 
   <p>
-    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-3B82F6.svg?style=flat-square" alt="License: MIT" /></a>
-    <img src="https://img.shields.io/badge/Agent_Skills_Standard-AAIF-06B6D4.svg?style=flat-square" alt="Agent Skills Standard (AAIF)" />
+    <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md_(AAIF_标准)-FF6A00.svg?style=flat-square" alt="Agent Skill: SKILL.md Standard" />
+    <img src="https://img.shields.io/badge/Cross--Host-Claude_Code_%7C_Codex_%7C_Cursor_%7C_WorkBuddy_%7C_DSH-6366F1.svg?style=flat-square" alt="Cross-Host Compatible" />
     <img src="https://img.shields.io/badge/Dependencies-Zero_(纯标准库)-10B981.svg?style=flat-square" alt="Zero Dependencies" />
-    <img src="https://img.shields.io/badge/Cross--Host-Claude_Code_%7C_Codex_%7C_Cursor_%7C_DSH_%7C_WorkBuddy-6366F1.svg?style=flat-square" alt="Cross-Host Compatible" />
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-3B82F6.svg?style=flat-square" alt="License: MIT" /></a>
   </p>
 </div>
 
