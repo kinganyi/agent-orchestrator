@@ -17,6 +17,20 @@
   </p>
 </div>
 
+<div align="center">
+  <h3>🎬 0.1 版概念宣传片（由 MOGA 一键生成）</h3>
+  <a href="https://raw.githubusercontent.com/kinganyi/agent-orchestrator/main/assets/promo-v0.1.mp4">
+    <img src="./assets/promo-v0.1-poster.png" alt="agent-orchestrator 0.1 版概念宣传片 — 点击播放" width="840" />
+  </a>
+  <p>
+    <sub>
+      ▶ <strong><a href="https://raw.githubusercontent.com/kinganyi/agent-orchestrator/main/assets/promo-v0.1.mp4">点击播放 1080p 有声宣传片（40s · 5.8 MB 原创立体声配乐）</a></strong> · <a href="./assets/promo-v0.1.mp4">仓库内查看视频文件</a><br/>
+      本支 40 秒三维连续光学空间宣传片（含五乐章动态排印与卡点环境配乐）使用 <a href="https://trymoga.app"><strong>MOGA (<code>trymoga.app</code>)</strong></a> 一键生成。<br/>
+      特别引用鸣谢 MOGA 官方开源仓库 <a href="https://github.com/HumanHarness/MOGA"><strong>HumanHarness/MOGA</strong></a>（<em>“Human taste, turned into lint — 为 Agent 打造的动效视频创作与审美工程工具”</em>）。
+    </sub>
+  </p>
+</div>
+
 ---
 
 ## 为什么多开 AI 写代码总是翻车？
@@ -160,7 +174,9 @@ agent-orchestrator/
 │   ├── plugin.json               # Cursor 插件标准清单
 │   └── marketplace.json          # Cursor Marketplace 索引清单 (Developer Tools / Productivity)
 ├── assets/
-│   └── logo.svg                  # 512x512 现代几何编排矢量图标
+│   ├── logo.svg                  # 512x512 现代几何编排矢量图标
+│   ├── promo-v0.1-poster.png     # 1080p 光学高清预览海报 (<360 KB)
+│   └── promo-v0.1.mp4            # 0.1 版 40s 1080p 有声概念宣传片 (由 MOGA 生成)
 ├── skills/
 │   ├── agent-orchestrator/       # 英文国际主版 (name: agent-orchestrator)
 │   │   ├── SKILL.md              # L1 零跳热路径 (<100 行)
