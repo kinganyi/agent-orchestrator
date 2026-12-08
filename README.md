@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/logo.svg" alt="agent-orchestrator logo" width="108" height="108" />
+  <img src="./assets/logo.png" alt="ANYI — agent-orchestrator logo" width="108" height="108" />
 
   <h1>agent-orchestrator</h1>
 
@@ -174,7 +174,7 @@ agent-orchestrator/
 │   ├── plugin.json               # Cursor Plugin manifest
 │   └── marketplace.json          # Cursor Marketplace catalog (Developer Tools / Productivity)
 ├── assets/
-│   ├── logo.svg                  # 512x512 vector icon
+│   ├── logo.png                  # 512x512 ANYI brand icon
 │   ├── promo-v0.1-poster.png     # 1080p optical poster preview (<360 KB)
 │   └── promo-v0.1.mp4            # v0.1 40s 1080p promo film w/ stereo score (MOGA)
 ├── skills/

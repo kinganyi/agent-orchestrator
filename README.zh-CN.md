@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/logo.svg" alt="agent-orchestrator logo" width="108" height="108" />
+  <img src="./assets/logo.png" alt="ANYI — agent-orchestrator logo" width="108" height="108" />
 
   <h1>agent-orchestrator</h1>
 
@@ -172,7 +172,7 @@ agent-orchestrator/
 │   ├── plugin.json               # Cursor 插件标准清单
 │   └── marketplace.json          # Cursor Marketplace 索引清单 (Developer Tools / Productivity)
 ├── assets/
-│   ├── logo.svg                  # 512x512 现代几何编排矢量图标
+│   ├── logo.png                  # 512x512 ANYI 品牌图标
 │   ├── promo-v0.1-poster.png     # 1080p 光学高清预览海报 (<360 KB)
 │   └── promo-v0.1.mp4            # 0.1 版 40s 1080p 有声概念宣传片 (由 MOGA 生成)
 ├── skills/

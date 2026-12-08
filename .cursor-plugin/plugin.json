@@ -8,6 +8,6 @@
   },
   "repository": "https://github.com/kinganyi/agent-orchestrator",
   "license": "MIT",
-  "icon": "assets/logo.svg",
+  "icon": "assets/logo.png",
   "keywords": ["multi-agent", "subagent", "orchestration", "claude-code", "codex", "worktree", "write-scope", "harness"]
 }
