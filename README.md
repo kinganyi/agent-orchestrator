@@ -19,12 +19,10 @@
 
 <div align="center">
   <h3>🎬 v0.1 Promo Film (Generated End-to-End with MOGA)</h3>
-  <a href="https://raw.githubusercontent.com/kinganyi/agent-orchestrator/main/assets/promo-v0.1.mp4">
-    <img src="./assets/promo-v0.1-poster.png" alt="agent-orchestrator v0.1 Promo Film — Click to Watch" width="840" />
-  </a>
+  <video src="https://github.com/user-attachments/assets/b02a0995-ff7a-4d1f-8c41-237f92f1396e" controls width="840"></video>
   <p>
     <sub>
-      ▶ <strong><a href="https://raw.githubusercontent.com/kinganyi/agent-orchestrator/main/assets/promo-v0.1.mp4">Stream 1080p MP4 w/ Original Stereo Score (40s · 5.8 MB)</a></strong> · <a href="./assets/promo-v0.1.mp4">View in Repository</a><br/>
+      🔊 <em>Tip: Click play and unmute the speaker icon on the player bar to hear the original 48kHz stereo score.</em><br/>
       Crafted end-to-end (continuous 3D optical space, 5-act kinetic typography &amp; frame-synced ambient score) with <a href="https://trymoga.app"><strong>MOGA (<code>trymoga.app</code>)</strong></a>.<br/>
       Special thanks to the official repository <a href="https://github.com/HumanHarness/MOGA"><strong>HumanHarness/MOGA</strong></a> — <em>"Human taste, turned into lint — motion graphics studio built for AI agents."</em>
     </sub>

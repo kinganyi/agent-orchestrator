@@ -19,12 +19,10 @@
 
 <div align="center">
   <h3>🎬 0.1 版概念宣传片（由 MOGA 一键生成）</h3>
-  <a href="https://raw.githubusercontent.com/kinganyi/agent-orchestrator/main/assets/promo-v0.1.mp4">
-    <img src="./assets/promo-v0.1-poster.png" alt="agent-orchestrator 0.1 版概念宣传片 — 点击播放" width="840" />
-  </a>
+  <video src="https://github.com/user-attachments/assets/b02a0995-ff7a-4d1f-8c41-237f92f1396e" controls width="840"></video>
   <p>
     <sub>
-      ▶ <strong><a href="https://raw.githubusercontent.com/kinganyi/agent-orchestrator/main/assets/promo-v0.1.mp4">点击播放 1080p 有声宣传片（40s · 5.8 MB 原创立体声配乐）</a></strong> · <a href="./assets/promo-v0.1.mp4">仓库内查看视频文件</a><br/>
+      🔊 <em>提示：点击播放并在播放器右下角点开小喇叭取消静音，即可聆听 48kHz 原创卡点立体声配乐。</em><br/>
       本支 40 秒三维连续光学空间宣传片（含五乐章动态排印与卡点环境配乐）使用 <a href="https://trymoga.app"><strong>MOGA (<code>trymoga.app</code>)</strong></a> 一键生成。<br/>
       特别引用鸣谢 MOGA 官方开源仓库 <a href="https://github.com/HumanHarness/MOGA"><strong>HumanHarness/MOGA</strong></a>（<em>“Human taste, turned into lint — 为 Agent 打造的动效视频创作与审美工程工具”</em>）。
     </sub>
