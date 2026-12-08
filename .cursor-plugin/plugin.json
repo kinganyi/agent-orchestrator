@@ -1,0 +1,13 @@
+{
+  "name": "agent-orchestrator",
+  "version": "3.0.0",
+  "description": "Risk-tiered multi-agent & subagent orchestration harness with write-scope conflict prevention, phase-0 interface stubbing, worktree isolation, and zero-dependency verification scripts.",
+  "author": {
+    "name": "kinganyi",
+    "url": "https://github.com/kinganyi"
+  },
+  "repository": "https://github.com/kinganyi/agent-orchestrator",
+  "license": "MIT",
+  "icon": "assets/logo.svg",
+  "keywords": ["multi-agent", "subagent", "orchestration", "claude-code", "codex", "worktree", "write-scope", "harness"]
+}

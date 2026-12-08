@@ -1,0 +1,24 @@
+{
+  "name": "agent-orchestrator",
+  "owner": {
+    "name": "kinganyi",
+    "url": "https://github.com/kinganyi"
+  },
+  "metadata": {
+    "description": "Risk-tiered multi-agent and subagent orchestration skills (English & Chinese tracks) with write-scope conflict prevention, phase-0 interface stubbing, worktree isolation, and zero-dependency verification scripts.",
+    "version": "3.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-orchestrator",
+      "source": ".",
+      "description": "Bilingual multi-agent & subagent orchestration harness bundling skills/agent-orchestrator (English) and skills/agent-orchestrator-zh (Chinese) with 6 zero-dependency verification scripts.",
+      "category": "Developer Tools",
+      "tags": ["Productivity", "Developer Tools", "multi-agent", "subagent", "orchestration", "worktree", "write-scope"],
+      "skills": [
+        "./skills/agent-orchestrator",
+        "./skills/agent-orchestrator-zh"
+      ]
+    }
+  ]
+}

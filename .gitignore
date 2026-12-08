@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment & local secrets
+.env
+.env.*
+
+# Build & distribution artifacts
+dist/
